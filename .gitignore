@@ -1,0 +1,43 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local files and build outputs
+.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+*.apk
+*.aab
+
+# Secrets and signing credentials
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+secrets.properties
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary files
+*.log
+*.tmp
